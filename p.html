@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="input1">
+    <input type="text" id="input2">
+    <button onclick="add()">add</button>
+    <button onclick="sub()">sub</button>
+    <p id="result"></p>
+    <script>
+        
+        let result = document.getElementById("result")
+        
+        const add = () => {
+            let a = parseInt(document.getElementById("input1").value);
+            let b = parseInt(document.getElementById("input2").value);
+            result.innerText = a + b;
+        }
+        const sub = () => {
+            let a = parseInt(document.getElementById("input1").value);
+            let b = parseInt(document.getElementById("input2").value);
+            result.innerText = a - b;}
+        
+    </script>
+</body>
+</html>
